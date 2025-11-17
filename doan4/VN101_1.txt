@@ -1,0 +1,5 @@
+Ma ve: VN101_1
+Ma chuyen bay: VN101
+CMND: 123
+Ho ten: Minh
+So ghe: 1

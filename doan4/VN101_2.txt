@@ -1,0 +1,5 @@
+Ma ve: VN101_2
+Ma chuyen bay: VN101
+CMND: 234
+Ho ten: Nhi
+So ghe: 2

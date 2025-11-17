@@ -1,0 +1,5 @@
+Ma ve: VN123_2
+Ma chuyen bay: VN123
+CMND: 123456
+Ho ten: min hieu
+So ghe: 2
